@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin
 
-Sitemap: https://www.benosh.tech/sitemap.xml
+Sitemap: https://tech.benosh.tech/sitemap.xml

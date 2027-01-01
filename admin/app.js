@@ -1459,7 +1459,7 @@ async function runPublish() {
             event.nothingToDo ? "Nothing to publish" : "Published",
             event.nothingToDo
               ? "Your live site already matches what is here."
-              : "Vercel is rebuilding now. benosh.tech will be live in about a minute."
+              : "Vercel is rebuilding now. The tech portfolio will be live in about a minute."
           );
           return;
         }

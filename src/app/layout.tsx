@@ -41,8 +41,7 @@ const mono = localFont({
 export const metadata: Metadata = {
   title: content.site.title,
   description: content.site.description,
-  // The canonical serving origin: benosh.tech 308-redirects to www, so OG and
-  // Twitter card URLs should resolve against the host that actually returns 200.
+  // Resolve canonical and social metadata against the tech portfolio's domain.
   metadataBase: new URL(content.site.url),
   alternates: { canonical: "/" },
   openGraph: {

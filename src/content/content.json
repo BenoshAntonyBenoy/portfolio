@@ -1,6 +1,6 @@
 {
   "site": {
-    "url": "https://www.benosh.tech",
+    "url": "https://tech.benosh.tech",
     "title": "Benosh Benoy — Developer. Designer. Strategist.",
     "description": "Portfolio of Benosh Benoy — Computer Science student building at the intersection of code, AI, and design. Projects in Python, AI, and UI/UX.",
     "ogTitle": "Benosh Benoy — Developer. Designer. Strategist.",
@@ -204,11 +204,11 @@
         "category": "Web apps"
       },
       {
-        "title": "Benosh.tech",
-        "tag": "Main portfolio",
-        "domain": "www.benosh.tech",
-        "href": "https://www.benosh.tech",
-        "description": "My main portfolio: code, design, AI projects, and the complete website collection.",
+        "title": "Tech.benosh.tech",
+        "tag": "Tech portfolio",
+        "domain": "tech.benosh.tech",
+        "href": "https://tech.benosh.tech",
+        "description": "My tech portfolio: code, design, AI projects, and the complete website collection.",
         "tech": [
           "Next.js",
           "TypeScript",
